@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/Titanium.Domain/Titanium.Domain.csproj" />
+        <Project Path="src/Titanium.Application/Titanium.Application.csproj" />
+        <Project Path="src/Titanium.EntityFrameworkCore/Titanium.EntityFrameworkCore.csproj" />
+        <Project Path="src/Titanium.Domain.Shared/Titanium.Domain.Shared.csproj" />
+        <Project Path="src/Titanium.Application.Contracts/Titanium.Application.Contracts.csproj" />
+        <Project Path="src/Titanium.HttpApi/Titanium.HttpApi.csproj" />
+        <Project Path="src/Titanium.HttpApi.Client/Titanium.HttpApi.Client.csproj" />
+        <Project Path="src/Titanium.HttpApi.Host/Titanium.HttpApi.Host.csproj" />
+        <Project Path="src/Titanium.DbMigrator/Titanium.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/Titanium.Application.Tests/Titanium.Application.Tests.csproj" />
+        <Project Path="test/Titanium.EntityFrameworkCore.Tests/Titanium.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/Titanium.TestBase/Titanium.TestBase.csproj" />
+        <Project Path="test/Titanium.Domain.Tests/Titanium.Domain.Tests.csproj" />
+        <Project Path="test/Titanium.HttpApi.Client.ConsoleTestApp/Titanium.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>

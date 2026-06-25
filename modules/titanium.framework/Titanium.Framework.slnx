@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+
+    <Folder Name="/src/">
+        <Project Path="src/Titanium.Framework.Domain.Shared/Titanium.Framework.Domain.Shared.csproj" />
+        <Project Path="src/Titanium.Framework.Domain/Titanium.Framework.Domain.csproj" />
+        <Project Path="src/Titanium.Framework.Application.Contracts/Titanium.Framework.Application.Contracts.csproj" />
+        <Project Path="src/Titanium.Framework.Application/Titanium.Framework.Application.csproj" />
+        <Project Path="src/Titanium.Framework.EntityFrameworkCore/Titanium.Framework.EntityFrameworkCore.csproj" />
+        <Project Path="src/Titanium.Framework.HttpApi/Titanium.Framework.HttpApi.csproj" />
+        <Project Path="src/Titanium.Framework.HttpApi.Client/Titanium.Framework.HttpApi.Client.csproj" />
+        <Project Path="src/Titanium.Framework.Installer/Titanium.Framework.Installer.csproj" />
+    </Folder>
+    
+    <Folder Name="/test/">
+        <Project Path="test/Titanium.Framework.TestBase/Titanium.Framework.TestBase.csproj" />
+        <Project Path="test/Titanium.Framework.EntityFrameworkCore.Tests/Titanium.Framework.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/Titanium.Framework.Domain.Tests/Titanium.Framework.Domain.Tests.csproj" />
+        <Project Path="test/Titanium.Framework.Application.Tests/Titanium.Framework.Application.Tests.csproj" />
+    </Folder>
+</Solution>

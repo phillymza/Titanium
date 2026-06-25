@@ -1,0 +1,55 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "cli": {
+    "analytics": false
+  },
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "dev-app": {
+      "projectType": "application",
+      "root": "projects/dev-app",
+      "sourceRoot": "projects/dev-app/src"
+    },
+    "framework": {
+      "projectType": "library",
+      "root": "projects/framework",
+      "sourceRoot": "projects/framework/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "projects/framework/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/framework/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/framework/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/framework/tsconfig.spec.json",
+            "buildTarget": "projects/framework:build",
+            "runner": "vitest"
+          }
+        },
+        "lint": {
+          "builder": "@angular-eslint/builder:lint",
+          "options": {
+            "lintFilePatterns": [
+              "projects/framework/**/*.ts",
+              "projects/framework/**/*.html"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

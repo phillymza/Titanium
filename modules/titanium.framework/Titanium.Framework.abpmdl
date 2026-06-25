@@ -1,0 +1,58 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "Titanium.Framework.Domain": {
+      "path": "src/Titanium.Framework.Domain/Titanium.Framework.Domain.abppkg",
+      "folder": "src"
+    },
+    "Titanium.Framework.Application.Contracts": {
+      "path": "src/Titanium.Framework.Application.Contracts/Titanium.Framework.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Titanium.Framework.Application": {
+      "path": "src/Titanium.Framework.Application/Titanium.Framework.Application.abppkg",
+      "folder": "src"
+    },
+    "Titanium.Framework.EntityFrameworkCore": {
+      "path": "src/Titanium.Framework.EntityFrameworkCore/Titanium.Framework.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Titanium.Framework.HttpApi": {
+      "path": "src/Titanium.Framework.HttpApi/Titanium.Framework.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Titanium.Framework.HttpApi.Client": {
+      "path": "src/Titanium.Framework.HttpApi.Client/Titanium.Framework.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Titanium.Framework.TestBase": {
+      "path": "test/Titanium.Framework.TestBase/Titanium.Framework.TestBase.abppkg",
+      "folder": "test"
+    },
+    "Titanium.Framework.EntityFrameworkCore.Tests": {
+      "path": "test/Titanium.Framework.EntityFrameworkCore.Tests/Titanium.Framework.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "Titanium.Framework.Domain.Tests": {
+      "path": "test/Titanium.Framework.Domain.Tests/Titanium.Framework.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "Titanium.Framework.Application.Tests": {
+      "path": "test/Titanium.Framework.Application.Tests/Titanium.Framework.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "Titanium.Framework.Domain.Shared": {
+      "path": "src/Titanium.Framework.Domain.Shared/Titanium.Framework.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Titanium.Framework.Installer": {
+       "path": "src/Titanium.Framework.Installer/Titanium.Framework.Installer.abppkg",
+       "folder": "src"
+    }
+  }
+}
